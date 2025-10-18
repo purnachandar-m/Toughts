@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily Thoughts</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Licorice&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="site-author">
+        purnachandar
+        <!-- <div class="about-me">
+          <span class="about-title"></span> – Developer, Tester & Tech
+          Enthusiast SDET at S&P Global<br />
+          I’m a curious and passionate tech lover who enjoys exploring new ideas
+          and building things that matter. When I’m not immersed in technology,
+          you’ll find me riding my bike, connecting with nature, and soaking up
+          life’s adventures.
+        </div> -->
+      </div>
+      <h1>🌿 Daily Thoughts</h1>
+      <div class="actions">
+        <input type="text" id="searchInput" placeholder="Search thoughts..." />
+        <select id="filterCategory">
+          <option value="all">All Categories</option>
+          <option value="Motivation">Motivation</option>
+          <option value="Work">Work</option>
+          <option value="Life">Life</option>
+          <option value="Tech">Tech</option>
+        </select>
+        <button id="toggleMode">🌙</button>
+        <a href="add.html" class="add-btn">+ Add Thought</a>
+      </div>
+    </header>
+    <div class="tagline">
+      My Mind in Words — where every thought finds a voice.
+    </div>
+
+    <main id="thoughtList" class="thought-list">
+      <!-- Thoughts will appear here -->
+    </main>
+
+    <footer class="footer-about">
+      <div class="footer-title">About This Website</div>
+      <div class="footer-text">
+        This website is a personal space where I share my daily thoughts —
+        ideas, reflections, and lessons from everyday life.<br />
+        It’s a place to pause, think, and grow together through words.<br />
+        If any of these thoughts connect with you, you’re welcome to share your
+        own too.<br />
+        Everyone has something worth expressing — your thought might inspire
+        someone today. 🌼
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
